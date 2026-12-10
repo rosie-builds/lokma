@@ -1,0 +1,4 @@
+:HL["/lokma/_next/static/chunks/19r3x72l14eh7.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"account","h":96,"c":"$Q2"}]]
+0:{"b":"t2ux8zUvjBXKCrB2qPlbK","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

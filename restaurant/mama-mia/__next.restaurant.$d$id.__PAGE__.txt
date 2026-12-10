@@ -1,0 +1,42 @@
+1:"$Sreact.fragment"
+2:"/lokma/_next/static/chunks/0hb9tiu10vjya.js"
+3:I[83456,["$2"],"CartProvider"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/lokma/_next/static/chunks/1vdoe9-o014yu.js"
+7:I[45781,["$2","$6"],"SiteHeader"]
+8:I[22016,["$2","$6"],""]
+9:I[45781,["$2","$6"],"SiteFooter"]
+12:I[45781,["$2","$6"],"Stars"]
+13:I[45781,["$2","$6"],"DishCard"]
+1a:"ViewportBoundary"
+1b:I[97367,["$2"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2"],"$1c"]
+1e:"$Sreact.suspense"
+1f:I[27201,["$2"],"IconMark"]
+:HL["/lokma/_next/static/chunks/19r3x72l14eh7.css","style"]
+:HL["/lokma/img/rest-mama-mia.jpg","image"]
+b:X
+e:X
+e:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L7",null,{}],["$","main",null,{"className":"page","children":[["$","div",null,{"className":"crumbs","children":[["$","$L8",null,{"href":"/","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L8",null,{"href":"/menu/","children":"Explore"}],["$","span",null,{"children":"/"}],["$","span",null,{"style":{"color":"var(--ink)","fontWeight":600},"children":"Mama Mia"}]]}],["$","section",null,{"className":"rest-hero","children":[["$","div",null,{"children":[["$","span",null,{"className":"rest-badge","style":{"position":"static","display":"inline-block","background":"var(--mint)","marginBottom":12},"children":"New"}],["$","h1",null,{"children":"Mama Mia"}],["$","p",null,{"className":"page-sub","style":{"marginTop":10},"children":"Stone-baked pizza, ciabatta sandwiches and a lasagne that sells out most Fridays by nine."}],["$","div",null,{"className":"rest-facts","children":[["$","div",null,{"children":[["$","div",null,{"className":"fact-label","children":"Rating"}],["$","div",null,{"className":"fact-value","children":[["$","$L12",null,{"rating":4.4}]," ",["$","span",null,{"style":{"color":"var(--muted)","fontWeight":500},"children":["(","753",")"]}]]}]]}],["$","div",null,{"children":[["$","div",null,{"className":"fact-label","children":"Delivery"}],["$","div",null,{"className":"fact-value","children":"30–40 min"}]]}],["$","div",null,{"children":[["$","div",null,{"className":"fact-label","children":"Minimum order"}],["$","div",null,{"className":"fact-value","children":"EGP 110"}]]}],["$","div",null,{"children":[["$","div",null,{"className":"fact-label","children":"Delivery fee"}],["$","div",null,{"className":"fact-value","children":"EGP 25"}]]}]]}]]}],["$","div",null,{"className":"rest-hero-art","children":["$","img",null,{"src":"/lokma/img/rest-mama-mia.jpg","alt":"Mama Mia food","width":"900","height":"675"}]}]]}],["$","section",null,{"className":"section","children":[["$","div",null,{"className":"section-head","children":[["$","h2",null,{"className":"section-title","children":"Menu"}],["$","span",null,{"className":"see-all","children":[5," dishes · prices in EGP"]}]]}],["$","div",null,{"className":"menu-grid","children":[["$","$L13","margherita",{"dish":{"id":"margherita","name":"Margherita","desc":"San Marzano tomato, fior di latte, basil, olive oil.","price":175,"cat":"pizza","restaurant":"mama-mia","art":"pizza","photo":"/lokma/img/dish-pizza.jpg"}}],["$","$L13","diavola",{"dish":{"id":"diavola","name":"Diavola","desc":"Spicy salami, chilli honey, mozzarella, oregano.","price":210,"cat":"pizza","restaurant":"mama-mia","art":"pizza","photo":"/lokma/img/dish-pizza.jpg"}}],["$","$L13","ciabatta-pollo",{"dish":{"id":"ciabatta-pollo","name":"Ciabatta Pollo","desc":"Grilled chicken, pesto, tomato and rocket on ciabatta.","price":150,"cat":"salads","restaurant":"mama-mia","art":"salads","photo":"/lokma/img/dish-salads.jpg"}}],["$","$L13","beef-lasagne",{"dish":{"id":"beef-lasagne","name":"Beef Lasagne","desc":"Six-hour ragu, bechamel, baked in a clay dish.","price":195,"cat":"pizza","restaurant":"mama-mia","art":"pizza","photo":"/lokma/img/dish-pizza.jpg"}}],["$","$L13","caprese-salad",{"dish":{"id":"caprese-salad","name":"Caprese Salad","desc":"Buffalo mozzarella, heirloom tomato, basil oil.","price":130,"cat":"salads","restaurant":"mama-mia","art":"salads","photo":"/lokma/img/dish-salads.jpg"}}]]}]]}],["$","div",null,{"className":"panel","style":{"marginTop":28,"display":"flex","justifyContent":"space-between","alignItems":"center","gap":18,"flexWrap":"wrap"},"children":[["$","div",null,{"children":[["$","div",null,{"className":"panel-title","children":"Ready when you are"}],["$","p",null,{"className":"page-sub","style":{"marginTop":4},"children":"Add dishes to your cart, then check out in two steps. Demo orders are saved on this device."}]]}],"$L14"]}]]}],"$L15","$L16"],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$b"}}]]
+f:[["children",{"s":{"n":"id","t":"d","k":"mama-mia","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
+c:[["children",{"s":"restaurant","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/lokma/_next/static/chunks/19r3x72l14eh7.css","precedence":"next"}],["$","script","script-0",{"src":"/lokma/_next/static/chunks/0hb9tiu10vjya.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","$L7",null,{}],["$","main",null,{"className":"page","children":["$","div",null,{"className":"panel empty","style":{"marginTop":26},"children":[["$","h2",null,{"children":"That page is not on the menu"}],["$","p",null,{"children":"The link may be old, or the kitchen may have closed."}],["$","$L8",null,{"href":"/","className":"btn btn-primary","children":"Back to home"}]]}]}],["$","$L9",null,{}]],[]]}]}]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0F6B3A"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Lokma — food delivery in Cairo"}],["$","meta","1",{"name":"description","content":"Lokma brings Cairo its favourite meals: burgers, pizza, fried chicken, sushi and fresh salads, delivered in about 30 minutes."}],["$","link","2",{"rel":"icon","href":"/lokma/icon.svg?icon.39664-pj4oofe.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1f","3",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$b"}},"u":"$@21","b":"t2ux8zUvjBXKCrB2qPlbK"}
+22:I[45781,["$2","$6"],"BottomNav"]
+23:I[97367,["$2"],"OutletBoundary"]
+14:["$","$L8",null,{"href":"/cart/","className":"btn btn-primary","children":"View cart"}]
+15:["$","$L9",null,{}]
+16:["$","$L22",null,{}]
+17:["$","script","script-0",{"src":"/lokma/_next/static/chunks/1vdoe9-o014yu.js","async":true}]
+18:["$","$L23",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
+b:300
+24:null
+21:true
+b:C
+10:"$undefined"
+d:"$undefined"
+a:"$undefined"
+20:"$undefined"
+19:"$undefined"

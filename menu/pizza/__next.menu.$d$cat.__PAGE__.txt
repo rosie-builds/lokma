@@ -1,0 +1,37 @@
+1:"$Sreact.fragment"
+2:"/lokma/_next/static/chunks/0hb9tiu10vjya.js"
+3:I[83456,["$2"],"CartProvider"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/lokma/_next/static/chunks/1vdoe9-o014yu.js"
+7:I[45781,["$2","$6"],"SiteHeader"]
+8:I[22016,["$2","$6"],""]
+9:I[45781,["$2","$6"],"SiteFooter"]
+12:I[45781,["$2","$6"],"DishCard"]
+13:I[45781,["$2","$6"],"RestCard"]
+14:I[45781,["$2","$6"],"BottomNav"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+19:"ViewportBoundary"
+1a:I[97367,["$2"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1d:I[27201,["$2"],"IconMark"]
+:HL["/lokma/_next/static/chunks/19r3x72l14eh7.css","style"]
+:HL["/lokma/img/cat-pizza.jpg","image"]
+b:X
+e:X
+e:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L7",null,{}],["$","main",null,{"className":"page","children":[["$","div",null,{"className":"crumbs","children":[["$","$L8",null,{"href":"/","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L8",null,{"href":"/menu/","children":"Explore"}],["$","span",null,{"children":"/"}],["$","span",null,{"style":{"color":"var(--ink)","fontWeight":600},"children":"Pizza"}]]}],["$","div",null,{"className":"page-head","children":[["$","div",null,{"style":{"display":"flex","gap":18,"alignItems":"center"},"children":[["$","span",null,{"className":"cat-art","style":{"width":88,"height":88},"children":["$","img",null,{"className":"cat-photo","src":"/lokma/img/cat-pizza.jpg","alt":"Pizza","width":"88","height":"88"}]}],["$","div",null,{"children":[["$","h1",null,{"className":"page-title","children":"Pizza"}],["$","p",null,{"className":"page-sub","children":[4," dishes from ",2," kitchens, delivered across Cairo."]}]]}]]}],["$","$L8",null,{"href":"/menu/","className":"btn btn-ghost","children":"All categories"}]]}],["$","section",null,{"className":"section","children":[["$","div",null,{"className":"section-head","children":[["$","h2",null,{"className":"section-title","children":"Dishes"}],["$","span",null,{"className":"see-all","children":"Prices in EGP"}]]}],["$","div",null,{"className":"menu-grid","children":[["$","$L12","garlic-naan",{"dish":{"id":"garlic-naan","name":"Garlic Naan","desc":"Tandoor-baked flatbread brushed with garlic butter.","price":35,"cat":"pizza","restaurant":"taste-of-india","art":"pizza","photo":"/lokma/img/dish-pizza.jpg"},"restaurantName":"Taste of India"}],["$","$L12","margherita",{"dish":{"id":"margherita","name":"Margherita","desc":"San Marzano tomato, fior di latte, basil, olive oil.","price":175,"cat":"pizza","restaurant":"mama-mia","art":"pizza","photo":"/lokma/img/dish-pizza.jpg"},"restaurantName":"Mama Mia"}],["$","$L12","diavola",{"dish":{"id":"diavola","name":"Diavola","desc":"Spicy salami, chilli honey, mozzarella, oregano.","price":210,"cat":"pizza","restaurant":"mama-mia","art":"pizza","photo":"/lokma/img/dish-pizza.jpg"},"restaurantName":"Mama Mia"}],["$","$L12","beef-lasagne",{"dish":{"id":"beef-lasagne","name":"Beef Lasagne","desc":"Six-hour ragu, bechamel, baked in a clay dish.","price":195,"cat":"pizza","restaurant":"mama-mia","art":"pizza","photo":"/lokma/img/dish-pizza.jpg"},"restaurantName":"Mama Mia"}]]}]]}],["$","section",null,{"className":"section","children":[["$","div",null,{"className":"section-head","children":["$","h2",null,{"className":"section-title","children":["Kitchens serving ","pizza"]}]}],["$","div",null,{"className":"rest-grid","children":[["$","$L13","taste-of-india",{"restaurant":{"id":"taste-of-india","name":"Taste of India","cuisine":"Indian","rating":4.6,"reviews":"1.2K","eta":"25–35 min","minOrder":90,"deliveryFee":20,"badge":"20% OFF","tagline":"Slow-cooked curries, tandoor breads and biryani pots from a kitchen that has not changed its recipes in eleven years.","palette":["#FDF1DC","#F6D9A8"],"photo":"/lokma/img/rest-taste-of-india.jpg"},"showDeal":true}],["$","$L13","mama-mia",{"restaurant":{"id":"mama-mia","name":"Mama Mia","cuisine":"Italian","rating":4.4,"reviews":"753","eta":"30–40 min","minOrder":110,"deliveryFee":25,"badge":"New","tagline":"Stone-baked pizza, ciabatta sandwiches and a lasagne that sells out most Fridays by nine.","palette":["#FDEDE8","#F3C3B4"],"photo":"/lokma/img/rest-mama-mia.jpg"},"showDeal":true}]]}]]}]]}],["$","$L9",null,{}],["$","$L14",null,{}]],[["$","script","script-0",{"src":"/lokma/_next/static/chunks/1vdoe9-o014yu.js","async":true}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$b"}}]]
+f:[["children",{"s":{"n":"cat","t":"d","k":"pizza","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
+c:[["children",{"s":"menu","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/lokma/_next/static/chunks/19r3x72l14eh7.css","precedence":"next"}],["$","script","script-0",{"src":"/lokma/_next/static/chunks/0hb9tiu10vjya.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","$L7",null,{}],["$","main",null,{"className":"page","children":["$","div",null,{"className":"panel empty","style":{"marginTop":26},"children":[["$","h2",null,{"children":"That page is not on the menu"}],["$","p",null,{"children":"The link may be old, or the kitchen may have closed."}],["$","$L8",null,{"href":"/","className":"btn btn-primary","children":"Back to home"}]]}]}],["$","$L9",null,{}]],[]]}]}]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0F6B3A"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Lokma — food delivery in Cairo"}],["$","meta","1",{"name":"description","content":"Lokma brings Cairo its favourite meals: burgers, pizza, fried chicken, sushi and fresh salads, delivered in about 30 minutes."}],["$","link","2",{"rel":"icon","href":"/lokma/icon.svg?icon.39664-pj4oofe.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1d","3",{}]]}]}],null]}],null]}],"p":"$@1e","v":null,"s":"$b"}},"u":"$@1f","b":"t2ux8zUvjBXKCrB2qPlbK"}
+17:null
+b:300
+1f:true
+b:C
+10:"$undefined"
+d:"$undefined"
+a:"$undefined"
+1e:"$undefined"
+18:"$undefined"

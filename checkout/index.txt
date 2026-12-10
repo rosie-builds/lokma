@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:"/lokma/_next/static/chunks/0hb9tiu10vjya.js"
+3:I[83456,["$2"],"CartProvider"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/lokma/_next/static/chunks/1vdoe9-o014yu.js"
+7:I[45781,["$2","$6"],"SiteHeader"]
+8:I[22016,["$2","$6"],""]
+9:I[45781,["$2","$6"],"SiteFooter"]
+d:I[47257,["$2"],"ClientPageRoot"]
+e:"/lokma/_next/static/chunks/31rqmrrlvy9vz.js"
+f:I[41628,["$2","$e","$6"],"default"]
+12:I[97367,["$2"],"OutletBoundary"]
+13:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$2"],"$15"]
+18:"MetadataBoundary"
+19:I[97367,["$2"],"$18"]
+1b:I[68027,["$2"],"default",1]
+:HL["/lokma/_next/static/chunks/19r3x72l14eh7.css","style"]
+b:X
+c:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Ld",null,{"Component":"$f","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@10","$@11"]}}],[["$","script","script-0",{"src":"/lokma/_next/static/chunks/31rqmrrlvy9vz.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/lokma/_next/static/chunks/1vdoe9-o014yu.js","async":true,"nonce":"$undefined"}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":"checkout","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
+0:{"P":null,"c":["","checkout",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/lokma/_next/static/chunks/19r3x72l14eh7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/lokma/_next/static/chunks/0hb9tiu10vjya.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L7",null,{}],["$","main",null,{"className":"page","children":["$","div",null,{"className":"panel empty","style":{"marginTop":26},"children":[["$","h2",null,{"children":"That page is not on the menu"}],["$","p",null,{"children":"The link may be old, or the kitchen may have closed."}],["$","$L8",null,{"href":"/","className":"btn btn-primary","children":"Back to home"}]]}]}],["$","$L9",null,{}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":"$L1a"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",[["$","link","0",{"rel":"stylesheet","href":"/lokma/_next/static/chunks/19r3x72l14eh7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"t2ux8zUvjBXKCrB2qPlbK"}
+b:C
+10:{}
+11:"$c:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0F6B3A"}]]
+1c:I[27201,["$2"],"IconMark"]
+14:null
+1a:[["$","title","0",{"children":"Lokma — food delivery in Cairo"}],["$","meta","1",{"name":"description","content":"Lokma brings Cairo its favourite meals: burgers, pizza, fried chicken, sushi and fresh salads, delivered in about 30 minutes."}],["$","link","2",{"rel":"icon","href":"/lokma/icon.svg?icon.39664-pj4oofe.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1c","3",{}]]

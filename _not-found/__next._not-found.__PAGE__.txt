@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:"/lokma/_next/static/chunks/0hb9tiu10vjya.js"
+3:I[83456,["$2"],"CartProvider"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/lokma/_next/static/chunks/1vdoe9-o014yu.js"
+7:I[45781,["$2","$6"],"SiteHeader"]
+8:I[22016,["$2","$6"],""]
+9:I[45781,["$2","$6"],"SiteFooter"]
+10:I[97367,["$2"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$2"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$2"],"$16"]
+18:I[27201,["$2"],"IconMark"]
+:HL["/lokma/_next/static/chunks/19r3x72l14eh7.css","style"]
+b:X
+e:X
+e:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L7",null,{}],["$","main",null,{"className":"page","children":["$","div",null,{"className":"panel empty","style":{"marginTop":26},"children":[["$","h2",null,{"children":"That page is not on the menu"}],["$","p",null,{"children":"The link may be old, or the kitchen may have closed."}],["$","$L8",null,{"href":"/","className":"btn btn-primary","children":"Back to home"}]]}]}],["$","$L9",null,{}]],[["$","script","script-0",{"src":"/lokma/_next/static/chunks/1vdoe9-o014yu.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$b"}}]]
+c:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/lokma/_next/static/chunks/19r3x72l14eh7.css","precedence":"next"}],["$","script","script-0",{"src":"/lokma/_next/static/chunks/0hb9tiu10vjya.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","$L7",null,{}],["$","main",null,{"className":"page","children":["$","div",null,{"className":"panel empty","style":{"marginTop":26},"children":[["$","h2",null,{"children":"That page is not on the menu"}],["$","p",null,{"children":"The link may be old, or the kitchen may have closed."}],["$","$L8",null,{"href":"/","className":"btn btn-primary","children":"Back to home"}]]}]}],["$","$L9",null,{}]],[]]}]}]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0F6B3A"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Lokma — food delivery in Cairo"}],["$","meta","1",{"name":"description","content":"Lokma brings Cairo its favourite meals: burgers, pizza, fried chicken, sushi and fresh salads, delivered in about 30 minutes."}],["$","link","2",{"rel":"icon","href":"/lokma/icon.svg?icon.39664-pj4oofe.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","3",{}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$b"}},"u":"$@1a","b":"t2ux8zUvjBXKCrB2qPlbK"}
+12:null
+b:300
+1a:true
+b:C
+d:"$undefined"
+a:"$undefined"
+19:"$undefined"
+13:"$undefined"

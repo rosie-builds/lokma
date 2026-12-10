@@ -1,0 +1,6 @@
+:HL["/lokma/_next/static/chunks/19r3x72l14eh7.css","style"]
+:HL["/lokma/img/rest-nile-bowl.jpg","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"nile-bowl","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"restaurant","h":262240,"c":"$Q2"}]]
+0:{"b":"t2ux8zUvjBXKCrB2qPlbK","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

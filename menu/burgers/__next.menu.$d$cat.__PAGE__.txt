@@ -1,0 +1,43 @@
+1:"$Sreact.fragment"
+2:"/lokma/_next/static/chunks/0hb9tiu10vjya.js"
+3:I[83456,["$2"],"CartProvider"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/lokma/_next/static/chunks/1vdoe9-o014yu.js"
+7:I[45781,["$2","$6"],"SiteHeader"]
+8:I[22016,["$2","$6"],""]
+9:I[45781,["$2","$6"],"SiteFooter"]
+12:I[45781,["$2","$6"],"DishCard"]
+13:I[45781,["$2","$6"],"RestCard"]
+1b:"ViewportBoundary"
+1c:I[97367,["$2"],"$1b"]
+1d:"MetadataBoundary"
+1e:I[97367,["$2"],"$1d"]
+1f:"$Sreact.suspense"
+20:I[27201,["$2"],"IconMark"]
+:HL["/lokma/_next/static/chunks/19r3x72l14eh7.css","style"]
+:HL["/lokma/img/cat-burgers.jpg","image"]
+b:X
+e:X
+e:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L7",null,{}],["$","main",null,{"className":"page","children":[["$","div",null,{"className":"crumbs","children":[["$","$L8",null,{"href":"/","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L8",null,{"href":"/menu/","children":"Explore"}],["$","span",null,{"children":"/"}],["$","span",null,{"style":{"color":"var(--ink)","fontWeight":600},"children":"Burgers"}]]}],["$","div",null,{"className":"page-head","children":[["$","div",null,{"style":{"display":"flex","gap":18,"alignItems":"center"},"children":[["$","span",null,{"className":"cat-art","style":{"width":88,"height":88},"children":["$","img",null,{"className":"cat-photo","src":"/lokma/img/cat-burgers.jpg","alt":"Burgers","width":"88","height":"88"}]}],["$","div",null,{"children":[["$","h1",null,{"className":"page-title","children":"Burgers"}],["$","p",null,{"className":"page-sub","children":[6," dishes from ",3," kitchens, delivered across Cairo."]}]]}]]}],["$","$L8",null,{"href":"/menu/","className":"btn btn-ghost","children":"All categories"}]]}],["$","section",null,{"className":"section","children":[["$","div",null,{"className":"section-head","children":[["$","h2",null,{"className":"section-title","children":"Dishes"}],["$","span",null,{"className":"see-all","children":"Prices in EGP"}]]}],["$","div",null,{"className":"menu-grid","children":[["$","$L12","classic-smasher",{"dish":{"id":"classic-smasher","name":"Classic Smasher","desc":"Double beef patty, cheddar, pickles, house sauce, brioche bun.","price":165,"cat":"burgers","restaurant":"burger-house","art":"burgers","photo":"/lokma/img/dish-burgers.jpg"},"restaurantName":"Burger House"}],["$","$L12","crispy-chicken-burger",{"dish":{"id":"crispy-chicken-burger","name":"Crispy Chicken Burger","desc":"Buttermilk-fried thigh, slaw and chipotle mayo.","price":145,"cat":"burgers","restaurant":"burger-house","art":"burgers","photo":"/lokma/img/dish-burgers.jpg"},"restaurantName":"Burger House"}],["$","$L12","loaded-fries",{"dish":{"id":"loaded-fries","name":"Loaded Fries","desc":"Hand-cut fries, cheese sauce, spring onion and smoked paprika.","price":85,"cat":"burgers","restaurant":"burger-house","art":"burgers","photo":"/lokma/img/dish-burgers.jpg"},"restaurantName":"Burger House"}],["$","$L12","bacon-cheddar",{"dish":{"id":"bacon-cheddar","name":"Cheddar Stack","desc":"Three patties, double cheddar, caramelised onion.","price":215,"cat":"burgers","restaurant":"burger-house","art":"burgers","photo":"/lokma/img/dish-burgers.jpg"},"restaurantName":"Burger House"}],["$","$L12","kofta-sandwich",{"dish":{"id":"kofta-sandwich","name":"Kofta Sandwich","desc":"Charcoal kofta, tahini, tomato in a toasted roll.","price":110,"cat":"burgers","restaurant":"zeytoun-grill","art":"burgers","photo":"/lokma/img/dish-burgers.jpg"},"restaurantName":"Zeytoun Grill"}],["$","$L12","hawawshi",{"dish":{"id":"hawawshi","name":"Hawawshi","desc":"Spiced mince baked inside baladi bread.","price":95,"cat":"burgers","restaurant":"nile-bowl","art":"burgers","photo":"/lokma/img/dish-burgers.jpg"},"restaurantName":"Nile Bowl"}]]}]]}],["$","section",null,{"className":"section","children":[["$","div",null,{"className":"section-head","children":["$","h2",null,{"className":"section-title","children":["Kitchens serving ","burgers"]}]}],["$","div",null,{"className":"rest-grid","children":[["$","$L13","burger-house",{"restaurant":{"id":"burger-house","name":"Burger House","cuisine":"Fast Food","rating":4.5,"reviews":"980","eta":"20–30 min","minOrder":70,"deliveryFee":15,"badge":"Popular","tagline":"Smashed patties on toasted brioche, hand-cut fries and shakes thick enough to stand a spoon in.","palette":["#FFEDE0","#F7C9A6"],"photo":"/lokma/img/rest-burger-house.jpg"},"showDeal":true}],"$L14","$L15"]}]]}]]}],"$L16","$L17"],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$b"}}]]
+f:[["children",{"s":{"n":"cat","t":"d","k":"burgers","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
+c:[["children",{"s":"menu","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/lokma/_next/static/chunks/19r3x72l14eh7.css","precedence":"next"}],["$","script","script-0",{"src":"/lokma/_next/static/chunks/0hb9tiu10vjya.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","$L7",null,{}],["$","main",null,{"className":"page","children":["$","div",null,{"className":"panel empty","style":{"marginTop":26},"children":[["$","h2",null,{"children":"That page is not on the menu"}],["$","p",null,{"children":"The link may be old, or the kitchen may have closed."}],["$","$L8",null,{"href":"/","className":"btn btn-primary","children":"Back to home"}]]}]}],["$","$L9",null,{}]],[]]}]}]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0F6B3A"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Lokma — food delivery in Cairo"}],["$","meta","1",{"name":"description","content":"Lokma brings Cairo its favourite meals: burgers, pizza, fried chicken, sushi and fresh salads, delivered in about 30 minutes."}],["$","link","2",{"rel":"icon","href":"/lokma/icon.svg?icon.39664-pj4oofe.svg","sizes":"any","type":"image/svg+xml"}],["$","$L20","3",{}]]}]}],null]}],null]}],"p":"$@21","v":null,"s":"$b"}},"u":"$@22","b":"t2ux8zUvjBXKCrB2qPlbK"}
+23:I[45781,["$2","$6"],"BottomNav"]
+24:I[97367,["$2"],"OutletBoundary"]
+14:["$","$L13","zeytoun-grill",{"restaurant":{"id":"zeytoun-grill","name":"Zeytoun Grill","cuisine":"Grills","rating":4.7,"reviews":"2.4K","eta":"30–40 min","minOrder":120,"deliveryFee":25,"badge":"Top rated","tagline":"Charcoal kofta, shish tawook and mezze trays built for a table of four.","palette":["#F1F7E9","#CDE3AF"],"photo":"/lokma/img/rest-zeytoun-grill.jpg"},"showDeal":true}]
+15:["$","$L13","nile-bowl",{"restaurant":{"id":"nile-bowl","name":"Nile Bowl","cuisine":"Egyptian","rating":4.5,"reviews":"1.8K","eta":"20–30 min","minOrder":60,"deliveryFee":12,"badge":"Family","tagline":"Koshari, molokhia and rice-stuffed vegetables, cooked the way a Cairo grandmother would approve of.","palette":["#FBF2E4","#EED9B4"],"photo":"/lokma/img/rest-nile-bowl.jpg"},"showDeal":true}]
+16:["$","$L9",null,{}]
+17:["$","$L23",null,{}]
+18:["$","script","script-0",{"src":"/lokma/_next/static/chunks/1vdoe9-o014yu.js","async":true}]
+19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
+b:300
+25:null
+22:true
+b:C
+10:"$undefined"
+d:"$undefined"
+a:"$undefined"
+21:"$undefined"
+1a:"$undefined"
